@@ -1,9 +1,0 @@
-for i in range(1, 7):
-    if( i == 5):
-        break
-print(i)
-
-for i in range(1,5):
-    if(i == 3):
-        continue
-    print(i)
